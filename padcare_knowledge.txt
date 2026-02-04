@@ -1,0 +1,25 @@
+PadCare Labs is a Pune-based clean-tech startup founded in 2018 by Ajinkya Dhariya.
+
+Problem:
+PadCare solves the problem of improper sanitary waste disposal, which causes health, hygiene, and environmental issues.
+
+Solution:
+PadCare developed the world’s first patented 5D technology that recycles used sanitary pads into wood pulp and plastic.
+
+How it works:
+Used sanitary waste is collected using odor-resistant bins.
+The waste is transported to PadCare facilities.
+The pads are sterilized and recycled using 5D technology.
+The output materials are reused, creating a closed-loop system.
+
+Impact:
+Improves hygiene and safety.
+Reduces landfill waste.
+Promotes sustainability.
+Supports responsible waste management.
+
+Use Cases:
+Corporate offices
+Residential societies
+Educational institutions
+Public spaces
